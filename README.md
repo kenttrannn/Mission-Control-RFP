@@ -27,7 +27,3 @@ Open the local URL printed by Vite. To create a production bundle, run `npm run 
 | Failure and recovery | Link lost | Check backup channel, simulate restoration, acknowledge queued command | Restored link and command acknowledgment |
 
 The map is a schematic illustration, not a geographic map. Status labels, routes, names, times, and responses are fictional.
-
-## Deployment
-
-This source is ready to deploy to a static host that supports Vite builds. The public deployment URL should be added to the project report after the team deploys and checks it.
