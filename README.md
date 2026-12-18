@@ -2,15 +2,7 @@
 
 A React UI prototype for the CECS 448 Assignment 4 fictional mission-management project. It uses only local, in-memory state and invented exercise data. It does not connect to aircraft, operational systems, databases, or live services.
 
-## Run locally
-
 Requirements: Node.js 18 or later and npm.
-
-    npm install
-    npm run dev
-
-Open the local URL printed by Vite. To create a production bundle, run `npm run build`; preview it locally with `npm run preview`.
-
 ## Tools and implementation
 
 - React 18 with Vite
